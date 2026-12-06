@@ -35,3 +35,5 @@ _Not supplied: this repository has no captured screenshot. Add a screenshot here
 ## Learning reflection
 
 Building this project demonstrates how a bounded decoder can separate packet parsing from the capture backend, how IPv4 headers and UDP/TCP port fields can be interpreted, and how synthetic fixtures enable repeatable tests without privileged networking. It also reinforces that packet payloads are sensitive, parsing must handle malformed input, and useful guardrails include explicit authorization, constrained scope, duration and count limits, and minimized previews.
+
+# CodeAlpha_BasicNetworkSniffer
